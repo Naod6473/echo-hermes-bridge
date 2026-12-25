@@ -1,4 +1,4 @@
-aioesphomeapi==46.28.0
+aioesphomeapi==46.35.1
 aiohttp>=3.9
 numpy
 faster-whisper>=1.1
